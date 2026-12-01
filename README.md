@@ -1,6 +1,6 @@
-# Import recipes from TikTok and Instagram links in a Jetpack Compose app
+# Import recipes from TikTok, Instagram, and YouTube Shorts links in a Jetpack Compose app
 
-A small Kotlin and Jetpack Compose app that imports a recipe from a TikTok or Instagram link with the [ClipParse Android SDK](https://github.com/clipparse/clipparse-android-sdk). Paste a link, or share a post from the TikTok or Instagram app, and get back the recipe as structured data: the title, ingredients with quantities and units, ordered steps, timings and servings.
+A small Kotlin and Jetpack Compose app that imports a recipe from a TikTok, Instagram, or YouTube Shorts link with the [ClipParse Android SDK](https://github.com/clipparse/clipparse-android-sdk). Paste a link, or share a post from TikTok, Instagram, or YouTube Shorts, and get back the recipe as structured data: the title, ingredients with quantities and units, ordered steps, timings and servings.
 
 The code is meant to be copied: take what you need into your own app.
 
@@ -23,7 +23,7 @@ The app runs on Android 6.0 (API level 23) or later.
 
 ## Learn more
 
-- [Guide: import recipes from TikTok and Instagram links in an Android app](https://docs.clipparse.com/guides/import-recipes-from-tiktok-instagram-android) walks through this code step by step.
+- [Guide: import recipes from TikTok, Instagram, and YouTube Shorts links in an Android app](https://docs.clipparse.com/guides/import-recipes-from-tiktok-instagram-android) walks through this code step by step.
 - The [API reference](https://docs.clipparse.com/) lists every recipe field and outcome.
 - [Pricing](https://clipparse.com/pricing) covers what each import costs and the plans past the free tier.
 

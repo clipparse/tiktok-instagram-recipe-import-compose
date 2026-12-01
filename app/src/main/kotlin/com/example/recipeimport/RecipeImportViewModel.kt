@@ -28,7 +28,7 @@ sealed interface ImportState {
     data class Failed(val message: String) : ImportState
 }
 
-/** Imports a recipe from a TikTok or Instagram link and exposes the state to the UI. */
+/** Imports a recipe from a TikTok, Instagram, or YouTube Shorts link and exposes the state to the UI. */
 class RecipeImportViewModel(application: Application) : AndroidViewModel(application) {
     private val client = ClipParseClient(application, apiKey = BuildConfig.CLIPPARSE_API_KEY)
 
@@ -61,7 +61,7 @@ class RecipeImportViewModel(application: Application) : AndroidViewModel(applica
 
 /** A message for the user, for each way an import can fail. */
 fun importErrorMessage(e: ClipParseException): String = when (e.code) {
-    ClipParseErrorCode.PlatformUnsupported -> "Only TikTok and Instagram links are supported."
+    ClipParseErrorCode.PlatformUnsupported -> "Only TikTok, Instagram, and YouTube Shorts links are supported."
     ClipParseErrorCode.InvalidRequest -> "That doesn't look like a link."
     ClipParseErrorCode.PostUnavailable -> "This post was deleted, is private, or doesn't exist."
     ClipParseErrorCode.Unauthorized,

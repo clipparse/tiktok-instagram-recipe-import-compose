@@ -14,7 +14,7 @@
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
-            <!-- Puts the app in the share sheet for links from TikTok, Instagram or a browser. -->
+            <!-- Puts the app in the share sheet for links from TikTok, Instagram, YouTube Shorts, or a browser. -->
             <intent-filter>
                 <action android:name="android.intent.action.SEND" />
                 <category android:name="android.intent.category.DEFAULT" />

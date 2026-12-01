@@ -42,7 +42,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import coil3.compose.AsyncImage
 import com.clipparse.sdk.model.Recipe
 
-/** Paste a TikTok or Instagram link, import it, and show the recipe. */
+/** Paste a TikTok, Instagram, or YouTube Shorts link, import it, and show the recipe. */
 @Composable
 fun ImportScreen(viewModel: RecipeImportViewModel) {
     val state by viewModel.state.collectAsStateWithLifecycle()
@@ -66,7 +66,7 @@ fun ImportScreen(viewModel: RecipeImportViewModel) {
                 OutlinedTextField(
                     value = viewModel.link,
                     onValueChange = { viewModel.link = it },
-                    label = { Text("TikTok or Instagram link") },
+                    label = { Text("TikTok, Instagram, or YouTube Shorts link") },
                     singleLine = true,
                     keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Uri, imeAction = ImeAction.Go),
                     keyboardActions = KeyboardActions(onGo = { viewModel.importRecipe() }),
@@ -89,7 +89,7 @@ fun ImportScreen(viewModel: RecipeImportViewModel) {
             }
             item {
                 Text(
-                    "You can also share a post to this app from TikTok or Instagram.",
+                    "You can also share a post to this app from TikTok, Instagram, or YouTube Shorts.",
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
